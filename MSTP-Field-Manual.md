@@ -109,7 +109,64 @@ Command | What it does
 /heli x | Cancels your pickup or supply drop.
 /heli help or /heli ? | Shows the commands in game.
 
+<h2 dir="ltr" style="">Mortar Support</h2>
 
-<p>Add a number for more rounds, 1 to 5, e.g. <code>/mortar s 3</code>.</p>
-<p>Only Sergeants and higher ranks can order fire. The mortar team at the base closest to you that can reach your position fires, and the rounds cost supplies like any other mortar order.</p>
-<p><em>The numbers shown are the defaults. A server can use different settings. Type <code>/mortar help</code> in chat to see this server's settings.</em></p></body></html>
+<h3 dir="ltr" style="">Mortar Crews</h3>
+
+<p dir="ltr" style="">Build a mortar at your base within 200 m of living quarters. A crew of your faction appears at the mortar: a gunner, a loader, and a spotter team.</p>
+
+<p dir="ltr" style="">If the crew is killed, a new crew comes after 5 minutes, as long as the mortar and the living quarters still stand. If the mortar is destroyed, its crew defends the base as infantry and no new crew comes.</p>
+
+<h3 dir="ltr" style="">Ordering Mortar Fire</h3>
+
+<p dir="ltr" style="">Sergeants and higher ranks can order fire from their faction's mortar teams.</p>
+
+<ol dir="ltr" style="">
+<li>Press <strong>M</strong> to open the map.</li>
+<li>Place a map marker of any type within 600 m of your position.</li>
+<li>Type one of these as the marker's text:
+<ul dir="ltr">
+<li><strong>Mortar HE</strong> fires one high-explosive round.</li>
+<li><strong>Mortar I</strong> fires one illumination round.</li>
+<li><strong>Mortar S</strong> fires one smoke round.</li>
+<li><strong>Mortar HE 3</strong>, <strong>Mortar I 3</strong>, or <strong>Mortar S 3</strong> fires three rounds. You can order 1 to 5 rounds.</li>
+</ul>
+
+</li>
+<li>The mortar team at the base closest to you that can reach the marker fires.</li>
+<li>When the rounds have been fired, your marker is removed.</li>
+</ol>
+
+<p dir="ltr" style="">A mortar reaches targets from 100 m to 2,200 m away. Each round costs 20 supplies from that mortar's base. The order is canceled if the base does not have enough. Rounds that are not fired are paid back.</p>
+
+<h3 dir="ltr" style="">Spotter Targets</h3>
+
+<p dir="ltr" style="">Mortar spotters watch the area around their base. When a spotter sees an enemy, a <strong>Mortar Target</strong> marker appears on your faction's map.</p>
+
+<ol dir="ltr" style="">
+<li>Press <strong>M</strong> to open the map.</li>
+<li>Left-click the <strong>Mortar Target</strong> marker.</li>
+<li>The mortar team at the base closest to you that can reach it fires 3 high-explosive rounds.</li>
+</ol>
+
+<p dir="ltr" style="">Only Sergeants and higher ranks can order fire. The rounds cost supplies like any other mortar order. A Mortar Target goes away after 2 minutes if no one orders fire on it.</p>
+
+<h3 dir="ltr" style="">Chat Commands</h3>
+
+<p dir="ltr" style="">Open chat and type one of these commands. Only you see the reply.</p>
+
+<div dir="ltr" style="">
+Command | What it does
+-- | --
+/mortar help | Shows the mortar support commands and this server's settings.
+/mortar ? | Does the same as /mortar help.
+/mortar s | Fires one smoke round at your position.
+/mortar i | Fires one illumination round at your position.
+
+</div>
+
+<p dir="ltr" style="">Add a number for more rounds, 1 to 5, e.g. <code dir="ltr">/mortar s 3</code>.</p>
+
+<p dir="ltr" style="">Only Sergeants and higher ranks can order fire. The mortar team at the base closest to you that can reach your position fires, and the rounds cost supplies like any other mortar order.</p>
+
+<p dir="ltr" style=""><em>The numbers shown are the defaults. A server can use different settings. Type <code dir="ltr">/mortar help</code> in chat to see this server's settings.</em></p>
