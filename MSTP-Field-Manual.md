@@ -38,7 +38,6 @@
 <h3>Have fun!</h3>
 <hr>
 <h2>AI</h2>
-<h3>AI</h3>
 <p>MSTP uses scripts to spawn AI in order to create a realistic milsim experience. Mods are optional, but highly recommended for the best experience.</p>
 <h3>FIA AI</h3>
 <ul>
@@ -61,7 +60,6 @@
 <p>Use the fewest mods you can for the best Arma experience and fewer client issues.</p>
 <hr>
 <h2>Helicopter Transport</h2>
-<h3>Helicopter Transport</h3>
 <p>Each faction has AI-crewed transport helicopters. They wait at the main base and fly players between helipads at bases the faction holds.</p>
 <h3>Calling the Helicopter</h3>
 <p>Stand at a helipad for 15 seconds, or type <code>/heli</code> there. Leaving the pad area cancels your request.</p>
