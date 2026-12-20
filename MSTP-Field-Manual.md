@@ -1,5 +1,3 @@
-<html><head></head><body><h1>MSTP Field Manual</h1>
-<p>The same pages you find in game under <strong>Field Manual &gt; MSTP</strong>.</p>
 <ul>
 <li><a href="https://claude.ai/chat/a985ec84-627d-3a7f-9f27-3b6ff3129b0a#mstp-guidelines">MSTP Guidelines</a></li>
 <li><a href="https://claude.ai/chat/a985ec84-627d-3a7f-9f27-3b6ff3129b0a#ai">AI</a></li>
